@@ -372,7 +372,7 @@ module nls {
 
 		// corrige as importações 'rw/nls'
 		const firstLine = model.get(0);
-		const patchedFirstLine = firstLine.replace(/(['"])vs\/nls\1/g, `$1rw/nls!${ moduleId }$1`);
+		const patchedFirstLine = firstLine.replace(/(['"])rw\/nls\1/g, `$1rw/nls!${ moduleId }$1`);
 		
         model.set(0, patchedFirstLine);
 
@@ -462,7 +462,7 @@ module nls {
         // preciso resolver isso no estilo macgyver
 		if (nlsExpressions.length) {
 			javascript = javascript.replace(/^define\(.*$/m, line => {
-				return line.replace(/(['"])vs\/nls\1/g, `$1rw/nls!${ moduleId }$1`);
+				return line.replace(/(['"])rw\/nls\1/g, `$1rw/nls!${ moduleId }$1`);
 			});
 		}
 

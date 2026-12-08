@@ -1,0 +1,27 @@
+{
+  "name": "clojure",
+  "version": "0.1.0",
+  "publisher": "nyx",
+  "engines": {
+    "nyx": "*"
+  },
+  "contributes": {
+    "languages": [{
+      "id": "clojure",
+      "aliases": ["clojure"],
+      "extensions": [
+        ".clj",
+        ".cljs",
+        ".cljx",
+        ".clojure",
+        ".edn"
+      ],
+      "configuration": "./clojure.configuration.json"
+    }],
+    "grammars": [{
+      "language": "clojure",
+      "scopeName": "source.clojure",
+      "path": "./syntaxes/clojure.tmLanguage."
+    }]
+  }
+}

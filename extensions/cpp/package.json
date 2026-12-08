@@ -1,0 +1,40 @@
+{
+  "name": "cpp",
+  "version": "0.1.0",
+  "publisher": "nyx",
+  "engines": {
+    "nyx": "*"
+  },
+  "contributes": {
+    "languages": [{
+      "id": "c",
+      "extensions": [
+        ".c",
+        ".h"
+      ],
+      "aliases": ["c"],
+      "configuration": "./cpp.configuration.json"
+    }, {
+      "id": "cpp",
+      "extensions": [
+        ".cpp",
+        ".cc",
+        ".cxx",
+        ".hpp",
+        ".hh",
+        ".hxx"
+      ],
+      "aliases": ["c++", "cpp"],
+      "configuration": "./cpp.configuration.json"
+    }],
+    "grammars": [{
+      "language": "c",
+      "scopeName": "source.c",
+      "path": "./syntaxes/c.plist"
+    }, {
+      "language": "cpp",
+      "scopeName": "source.c++",
+      "path": "./syntaxes/c++.plist"
+    }]
+  }
+}

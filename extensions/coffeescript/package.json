@@ -1,0 +1,32 @@
+{
+  "name": "coffeescript",
+  "version": "0.1.0",
+  "publisher": "nyx",
+  "engines": {
+    "nyx": "*"
+  },
+  "contributes": {
+    "languages": [{
+      "id": "coffeescript",
+      "extensions": [
+        ".coffee"
+      ],
+      "aliases": [
+        "coffeescript",
+        "coffee"
+      ],
+      "configuration": "./coffeescript.configuration.json"
+    }],
+    "grammars": [{
+      "language": "coffeescript",
+      "scopeName": "source.coffeescript",
+      "path": "./syntaxes/coffeescript.tmLanguage."
+    }],
+    "debuggers": [{
+      "type": "node",
+      "enableBreakpointsFor": {
+        "languageIds": ["coffeescript"]
+      }
+    }]
+  }
+}

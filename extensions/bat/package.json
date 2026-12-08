@@ -1,0 +1,27 @@
+{
+  "name": "bat",
+  "version": "0.1.0",
+  "publisher": "nyx",
+  "engines": {
+    "nyx": "*"
+  },
+  "contributes": {
+    "languages": [{
+      "id": "bat",
+      "extensions": [
+        ".bat",
+        ".cmd"
+      ],
+      "aliases": [
+        "batch",
+        "bat"
+      ],
+      "configuration": "./bat.configuration.json"
+    }],
+    "grammars": [{
+      "language": "bat",
+      "scopeName": "source.dosbatch",
+      "path": "./syntaxes/batch file.tmLanguage."
+    }]
+  }
+}

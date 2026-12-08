@@ -1,0 +1,90 @@
+{
+  "name": "csharp-o",
+  "version": "0.1.0",
+  "publisher": "nyx",
+  "engines": {
+    "nyx": "*"
+  },
+  "activationEvents": [
+    "onLanguage:csharp",
+    "onCommand:o.restart",
+    "onCommand:o.pickProjectAndStart",
+    "onCommand:o.restore",
+    "onCommand:o.execute",
+    "onCommand:o.showOutput",
+    "onCommand:o.execute",
+    "onCommand:o.execute-last-command"
+  ],
+  "main": "./out/omnisharpMain",
+  "scripts": {
+    "postinstall": "gulp omnisharp",
+    "nyx:prepublish": "node ../../node_modules/gulp/bin/gulp.js --gulpfile ../../gulpfile.plugins.js compile-plugin:csharp-o ./tsconfig.json"
+  },
+  "dependencies": {
+    "applicationinsights": "^3.17.0",
+    "run-in-terminal": "^0.0.3",
+    "semver": "^7.8.6"
+  },
+  "devDependencies": {
+    "del": "^9.0.1",
+    "gulp": "^5.0.1",
+    "gulp-decompress": "^3.0.0",
+    "gulp-download": "^0.0.1",
+    "typescript": "^7.0.2"
+  },
+  "extensionDependencies": [
+    "nyx.csharp"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "command": "o.restart",
+        "title": "reiniciar omnisharp",
+        "category": "omnisharp"
+      }, {
+        "command": "o.pickProjectAndStart",
+        "title": "selecionar projeto",
+        "category": "omnisharp"
+      }, {
+        "command": "o.restore",
+        "title": "restaurar pacotes",
+        "category": "dnx"
+      }, {
+        "command": "o.execute",
+        "title": "rodar comando",
+        "category": "dnx"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "o.showOutput",
+        "key": "ctrl+l l",
+        "mac": "cmd+l l"
+      }, {
+        "command": "o.execute",
+        "key": "ctrl+l shift+r",
+        "mac": "cmd+l shift+r"
+      }, {
+        "command": "o.execute-last-command",
+        "key": "ctrl+l r",
+        "mac": "cmd+l r"
+      }, {
+        "command": "^acceptSelectedSuggestion",
+        "key": "shift+0",
+        "when": "editorTextFocus && suggestWidgetVisible && editorLangId == 'csharp' && suggestionSupportsAcceptOnKey"
+      }, {
+        "command": "^acceptSelectedSuggestion",
+        "key": "shift+9",
+        "when": "editorTextFocus && suggestWidgetVisible && editorLangId == 'csharp' && suggestionSupportsAcceptOnKey"
+      }, {
+        "command": "^acceptSelectedSuggestion",
+        "key": ".",
+        "when": "editorTextFocus && suggestWidgetVisible && editorLangId == 'csharp' && suggestionSupportsAcceptOnKey"
+      }
+    ],
+    "snippets": [{
+      "language": "csharp",
+      "path": "./snippets/csharp.json"
+    }]
+  }
+}

@@ -32608,7 +32608,7 @@ var ts;
             // This means "compare in a case insensitive manner."
             var baseSensitivity = { sensitivity: "base" };
             function compareNavigateToItems(i1, i2) {
-                // TODO(cyrusn): get the gamut of comparisons that VS already uses here.
+                // TODO(cyrusn): get the gamut of comparisons that rw already uses here.
                 // Right now we just sort by kind first, and then by name of the item.
                 // We first sort case insensitively.  So "Aaa" will come before "bar".
                 // Then we sort case sensitively, so "aaa" will come before "Aaa".
@@ -44309,7 +44309,7 @@ var ts;
         module.exports = ts;
     }
 })(ts || (ts = {}));
-/// TODO: this is used by VS, clean this up on both sides of the interface
+/// TODO: this is used by rw, clean this up on both sides of the interface
 /* @internal */
 var TypeScript;
 (function (TypeScript) {
