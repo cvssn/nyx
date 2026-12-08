@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        
+        <title>
+            testes de nyx
+        </title>
+    </head>
+
+    <body>
+        <div id="mocha"></div>
+
+        <!-- <script src="https://cdn.rawgit.com/jquery/jquery/2.1.4/dist/jquery.min.js"></script>
+        <script src="https://cdn.rawgit.com/automattic/expect.js/0.3.1/index.js"></script> -->
+
+        <script src="/out/rw/loader.js"></script>
+        <script src="https://cdn.rawgit.com/mochajs/mocha/2.2.5/mocha.js"></script>
+
+        <script>
+            mocha.setup('tdd');
+
+            require.config({
+                baseUrl: '/out',
+
+                paths: {
+                    assert: '/test/assert.js'
+                }
+            });
+
+            require({{ modules }}, function() {
+                mocha.run();
+            });
+        </script>
+    </body>
+</html>

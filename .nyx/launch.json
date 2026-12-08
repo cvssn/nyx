@@ -1,0 +1,51 @@
+{
+    "version": "0.1.0",
+    "configurations": [
+        {
+            "name": "testes unitários",
+            "type": "node",
+            "request": "launch",
+            "program": "node_modules/mocha/bin/_mocha",
+            "stopOnEntry": false,
+
+            "args": [
+                "--timeout",
+                "999999",
+                "--colors"
+            ],
+
+            "cwd": ".",
+
+            "runtimeExecutable": null,
+            "runtimeArgs": [],
+
+            "env": {},
+
+            "sourceMaps": true,
+
+            "outDir": "out"
+        }, {
+            "name": "anexar à host de extensão",
+            "type": "node",
+            "request": "attach",
+            "port": 5870,
+            "sourceMaps": true,
+            "outDir": "out"
+        }, {
+            "name": "testes de api de nyx",
+            "type": "extensionHost",
+            "request": "launch",
+            "runtimeExecutable": "${execPath}",
+
+            "args": [
+                "${workspaceRoot}/extensions/nyx-api-tests/testWorkspace",
+                "--extensionDevelopmentPath=${workspaceRoot}/extensions/nyx-api-tests",
+                "--extensionTestsPath=${workspaceRoot}/extensions/nyx-api-tests/out"
+            ],
+
+            "stopOnEntry": false,
+            "sourceMaps": true,
+            "outDir": "out"
+        }
+    ]
+}

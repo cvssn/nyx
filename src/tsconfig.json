@@ -1,0 +1,16 @@
+{
+    "compilerOptions": {
+        "module": "amd",
+        "noImplicitAny": false,
+        "removeComments": false,
+        "preserveConstEnums": true,
+        "target": "es5",
+        "sourceMap": false,
+        "experimentalDecorators": true
+    },
+
+    "exclude": [
+        "rw/languages/typescript/common/lib/lib.es6.d.ts",
+        "rw/languages/typescript/common/lib/lib.d.ts"
+    ]
+}

@@ -1,0 +1,15 @@
+{
+    "name": "rw",
+
+    "dependencies": [],
+
+    "libs": [
+        "lib.core.d.ts"
+    ],
+
+    "sources": [],
+    
+    "declares": [
+        "rw/nls.d.ts"
+    ]
+}
