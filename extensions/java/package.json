@@ -1,0 +1,26 @@
+{
+  "name": "java",
+  "version": "0.1.0",
+  "publisher": "nyx",
+  "engines": {
+    "nyx": "*"
+  },
+  "contributes": {
+    "languages": [{
+      "id": "java",
+      "extensions": [
+        ".java",
+        ".jav"
+      ],
+      "aliases": [
+        "java"
+      ],
+      "configuration": "./java.configuration.json"
+    }],
+    "grammars": [{
+      "language": "java",
+      "scopeName": "source.java",
+      "path": "./syntaxes/Java.plist"
+    }]
+  }
+}

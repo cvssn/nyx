@@ -68,7 +68,7 @@ export abstract class OmnisharpServer {
 		return this._solutionPath;
 	}
 
-	public getChannel(): vscode.OutputChannel {
+	public getChannel(): nyx.OutputChannel {
 		return this._channel;
 	}
 

@@ -1,0 +1,31 @@
+{
+  "name": "groovy",
+  "version": "0.1.0",
+  "publisher": "nyx",
+  "engines": {
+    "nyx": "*"
+  },
+  "contributes": {
+    "languages": [{
+      "id": "groovy",
+      "aliases": [
+        "groovy"
+      ],
+      "extensions": [
+        ".groovy",
+        ".gvy",
+        ".gradle"
+      ],
+      "configuration": "./groovy.configuration.json"
+    }],
+    "grammars": [{
+      "language": "groovy",
+      "scopeName": "source.groovy",
+      "path": "./syntaxes/Groovy.tmLanguage."
+    }],
+    "snippets": [{
+      "language": "groovy",
+      "path": "./snippets/groovy.json"
+    }]
+  }
+}

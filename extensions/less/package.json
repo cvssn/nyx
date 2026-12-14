@@ -1,0 +1,28 @@
+{
+  "name": "less",
+  "version": "0.1.0",
+  "publisher": "nyx",
+  "engines": {
+    "nyx": "*"
+  },
+  "contributes": {
+    "languages": [{
+      "id": "less",
+      "aliases": [
+        "less"
+      ],
+      "extensions": [
+        ".less"
+      ],
+      "mimetypes": [
+        "text/x-less",
+        "text/less"
+      ]
+    }],
+    "grammars": [{
+      "language": "less",
+      "scopeName": "source.css.less",
+      "path": "./syntaxes/LESS.tmLanguage"
+    }]
+  }
+}

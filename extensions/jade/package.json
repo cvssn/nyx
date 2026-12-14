@@ -1,0 +1,25 @@
+{
+  "name": "jade",
+  "version": "0.1.0",
+  "publisher": "nyx",
+  "engines": {
+    "nyx": "*"
+  },
+  "contributes": {
+    "languages": [{
+      "id": "jade",
+      "extensions": [
+        ".jade"
+      ],
+      "aliases": [
+        "jade"
+      ],
+      "configuration": "./jade.configuration.json"
+    }],
+    "grammars": [{
+      "language": "jade",
+      "scopeName": "text.jade",
+      "path": "./syntaxes/Jade.tmLanguage"
+    }]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "docker",
+  "version": "0.1.0",
+  "publisher": "nyx",
+  "engines": {
+    "nyx": "*"
+  },
+  "contributes": {
+    "languages": [{
+      "id": "dockerfile",
+      "extensions": [
+        ".dockerfile"
+      ],
+      "filenames": [
+        "dockerfile"
+      ],
+      "aliases": [
+        "dockerfile"
+      ],
+      "configuration": "./dockerfile.configuration.json"
+    }],
+    "grammars": [{
+      "language": "dockerfile",
+      "scopeName": "source.dockerfile",
+      "path": "./syntaxes/Dockerfile.tmLanguage."
+    }]
+  }
+}

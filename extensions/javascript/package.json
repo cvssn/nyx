@@ -1,0 +1,52 @@
+{
+  "name": "javascript",
+  "version": "0.1.0",
+  "publisher": "nyx",
+  "engines": {
+    "nyx": "*"
+  },
+  "contributes": {
+    "languages": [{
+      "id": "javascriptreact",
+      "aliases": [
+        "javascript react",
+        "jsx"
+      ],
+      "extensions": [
+        ".jsx"
+      ]
+    }, {
+      "id": "javascript",
+      "aliases": [
+        "javascript",
+        "js"
+      ],
+      "extensions": [
+        ".js",
+        ".es6"
+      ],
+      "filenames": [
+        "jakefile"
+      ],
+      "firstLine": "^#!.*\\bnode",
+      "mimetypes": [
+        "text/javascript"
+      ]
+    }],
+    "grammars": [{
+      "language": "javascriptreact",
+      "scopeName": "source.jsx",
+      "path": "./syntaxes/JavaScriptReact.tmLanguage"
+    }, {
+      "language": "javascript",
+      "scopeName": "source.js",
+      "path": "./syntaxes/JavaScript.tmLanguage"
+    }, {
+      "scopeName": "source.js.regexp",
+      "path": "./syntaxes/Regular Expressions (JavaScript).tmLanguage"
+    }, {
+      "language": "javascript",
+      "path": "./snippets/javascript.json"
+    }]
+  }
+}

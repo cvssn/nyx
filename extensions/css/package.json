@@ -1,0 +1,31 @@
+{
+  "name": "css",
+  "version": "0.1.0",
+  "publisher": "nyx",
+  "engines": {
+    "nyx": "*"
+  },
+  "contributes": {
+    "languages": [{
+      "id": "css",
+      "aliases": [
+        "css"
+      ],
+      "extensions": [
+        ".css"
+      ],
+      "mimetypes": [
+        "text/css"
+      ]
+    }],
+    "grammars": [{
+      "language": "css",
+      "scopeName": "source.css",
+      "path": "./syntaxes/css.plist"
+    }],
+    "snippets": [{
+      "language": "css",
+      "path": "./snippets/css.json"
+    }]
+  }
+}

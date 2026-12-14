@@ -1,0 +1,26 @@
+{
+  "name": "csharp",
+  "version": "0.1.0",
+  "publisher": "nyx",
+  "engines": {
+    "nyx": "*"
+  },
+  "contributes": {
+    "languages": [{
+      "id": "csharp",
+      "extensions": [
+        ".cs",
+        ".csx"
+      ],
+      "aliases": [
+        "c#",
+        "csharp"
+      ]
+    }],
+    "grammars": [{
+      "language": "csharp",
+      "scopeName": "source.cs",
+      "path": "./syntaxes/csharp.json"
+    }]
+  }
+}
