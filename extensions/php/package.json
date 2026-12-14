@@ -1,0 +1,52 @@
+{
+  "name": "php",
+  "version": "0.1.0",
+  "publisher": "nyx",
+  "engines": {
+    "nyx": "*"
+  },
+  "activationEvents": ["onLanguage:php"],
+  "main": "./out/phpMain",
+  "contributes": {
+    "languages": [{
+      "id": "php",
+      "extensions": [
+        ".php",
+        ".phtml",
+        ".ctp"
+      ],
+      "aliases": [
+        "php"
+      ],
+      "mimetypes": [
+        "application/x-php"
+      ],
+      "configuration": "./php.configuration.json"
+    }],
+    "snippets": [{
+      "language": "php",
+      "path": "./snippets/php.json"
+    }],
+    "configuration": {
+      "title": "opções de configuração de php",
+      "type": "object",
+      "properties": {
+        "php.validate.executablePath": {
+          "type": "string",
+          "default": null,
+          "description": "aponta para o executável php."
+        },
+        "php.validate.run": {
+          "type": "string",
+          "enum": ["onSave", "onType"],
+          "default": "onSave",
+          "description": "se o linter é executado ao salvar ou durante a digitação."
+        }
+      }
+    }
+  },
+  "isAMD": true,
+  "scripts": {
+    "nyx:prepublish": "node ../../node_modules/gulp/bin/gulp.js --gulpfile ../../gulpfile.plugins.js compile-plugin:php"
+  }
+}

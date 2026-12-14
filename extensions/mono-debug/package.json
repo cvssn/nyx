@@ -1,0 +1,8 @@
+{
+  "name": "mono-debug-placeholder",
+  "version": "0.10.0",
+  "publisher": "nyx",
+  "engines": {
+    "nyx": "0.10.x"
+  }
+}

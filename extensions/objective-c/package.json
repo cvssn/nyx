@@ -1,0 +1,25 @@
+{
+  "name": "objective-c",
+  "version": "0.1.0",
+  "publisher": "nyx",
+  "engines": {
+    "nyx": "*"
+  },
+  "contributes": {
+    "languages": [{
+      "id": "objective-c",
+      "extensions": [
+        ".m"
+      ],
+      "aliases": [
+        "objective-c"
+      ],
+      "configuration": "./objective-c.configuration.json"
+    }],
+    "grammars": [{
+      "language": "objective-c",
+      "scopeName": "source.objc",
+      "path": "./syntaxes/Objective-C.tmLanguage"
+    }]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "make",
+  "version": "0.1.0",
+  "publisher": "nyx",
+  "engines": {
+    "nyx": "*"
+  },
+  "contributes": {
+    "languages": [{
+      "id": "makefile",
+      "aliases": [
+        "makefile"
+      ],
+      "filenames": [
+        "makefile",
+        "gnumakefile",
+        "ocamlmakefile"
+      ],
+      "configuration": "./make.configuration.json"
+    }],
+    "grammars": [{
+      "language": "makefile",
+      "scopeName": "source.makefile",
+      "path": "./syntaxes/Makefile.plist"
+    }]
+  }
+}
